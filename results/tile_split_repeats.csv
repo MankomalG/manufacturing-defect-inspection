@@ -1,0 +1,4 @@
+split_seed,test_defective,test_images,image_auroc,test_mAP50,test_mAP50_95
+42,17,50,1.0,0.868,0.622
+43,17,50,0.993,0.895,0.539
+44,17,50,1.0,0.851,0.465

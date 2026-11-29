@@ -1,0 +1,11 @@
+,mean,std
+test_mAP50,0.731,0.005
+test_mAP50_95,0.389,0.012
+test_precision,0.658,0.023
+test_recall,0.668,0.019
+ap50_crazing,0.502,0.015
+ap50_inclusion,0.827,0.009
+ap50_patches,0.931,0.003
+ap50_pitted_surface,0.775,0.027
+ap50_rolled-in_scale,0.502,0.037
+ap50_scratches,0.85,0.039

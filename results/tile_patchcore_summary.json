@@ -1,0 +1,29 @@
+{
+  "dataset": "MVTec AD, category tile",
+  "train_images_good_only": 230,
+  "test_images": 117,
+  "model": "PatchCore (Anomalib)",
+  "backbone": "wide_resnet50_2 (ImageNet pretrained)",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_sampling_ratio": 0.1,
+  "num_neighbors": 9,
+  "input_size_after_preprocessing": [
+    256,
+    256
+  ],
+  "tuned_on_test_images": false,
+  "fit_seconds_T4": 103.2,
+  "speed_ms_per_image_T4_patchcore": 38.3,
+  "speed_ms_per_image_T4_yolov8n": 12.7,
+  "image_auroc_all_117_test_images": 1.0,
+  "pixel_auroc_all_117_test_images": 0.955,
+  "versions": {
+    "anomalib": "2.7.1",
+    "torch": "2.14.1+cu130",
+    "ultralytics": "8.4.220"
+  },
+  "note": "tqdm progress bar in coreset step replaced by plain loop (Colab display bug); does not change results"
+}

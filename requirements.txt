@@ -1,0 +1,14 @@
+# Core
+ultralytics>=8.4.215,<8.5
+anomalib==2.7.1
+
+# Data / metrics / plots
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python
+pyyaml
+
+# Note: torch and torchvision are not pinned here. Google Colab provides them
+# (the PatchCore run used torch 2.14.1 with CUDA 13).

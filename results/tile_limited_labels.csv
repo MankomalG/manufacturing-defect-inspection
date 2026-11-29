@@ -1,0 +1,6 @@
+run,defective_train_images,epochs,seed,image_auroc,test_mAP50,test_mAP50_95,patience
+tile_10pct_seed0,5,350,0,0.631,0.302,0.159,
+tile_25pct_seed0,11,350,0,0.775,0.306,0.202,
+tile_50pct_seed0,25,280,0,0.998,0.793,0.483,
+tile_10pct_seed0_nostop,5,350,0,0.631,0.302,0.159,1000.0
+tile_25pct_seed0_nostop,11,350,0,0.98,0.508,0.214,1000.0

@@ -1,0 +1,30 @@
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.ckpt
+weights/
+
+# Datasets and archives (never upload data)
+*.zip
+*.tar.xz
+*.tar.gz
+Data/
+datasets/
+mvtec/
+neu_yolo/
+tile_yolo/
+
+# Training run folders (weights, caches)
+runs/
+*.cache
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
