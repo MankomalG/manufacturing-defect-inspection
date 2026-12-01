@@ -1,0 +1,6 @@
+defect_type,PatchCore,YOLO
+manipulated_front,0.971,0.961
+scratch_head,0.961,1.0
+scratch_neck,0.98,0.932
+thread_side,0.902,0.922
+thread_top,1.0,1.0

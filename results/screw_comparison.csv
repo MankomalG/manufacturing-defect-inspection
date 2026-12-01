@@ -1,0 +1,4 @@
+split_seed,test_images,test_defective,YOLO_AUROC,PatchCore_AUROC
+42,66,25,0.963,0.963
+43,66,25,0.885,0.952
+44,66,25,0.948,0.955

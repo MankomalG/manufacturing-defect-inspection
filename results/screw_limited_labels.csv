@@ -1,0 +1,5 @@
+defective_train_images,epochs,test_images,test_defective,image_auroc,test_mAP50,test_mAP50_95
+6,280,66,25,0.793,0.088,0.025
+18,233,66,25,0.838,0.34,0.168
+34,200,66,25,0.855,0.373,0.174
+69,156,66,25,0.963,0.546,0.262
